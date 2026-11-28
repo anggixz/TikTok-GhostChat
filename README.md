@@ -18,6 +18,16 @@ Unlike conventional web browser docks or heavyweight Electron-based overlays, Ti
 
 ---
 
+## Preview
+
+| Live Stream & Chat Feed | Appearance & Customization |
+| :---: | :---: |
+| <img src="preview1.png" width="340" alt="Live Stream & Chat Feed" /> | <img src="preview2.png" width="340" alt="Appearance & Customization Settings" /> |
+| **Google TTS & Sound Alerts** | **Global Keybinds & Shortcuts** |
+| <img src="preview3.png" width="340" alt="TTS & Audio Alerts Settings" /> | <img src="preview4.png" width="340" alt="Global Keybinds Settings" /> |
+
+---
+
 ## Key Features
 
 - **True Ghost Mode**: Strips window borders and standard title bar chrome entirely, leaving only a semi-transparent message stream and an optional minimalist viewer badge. A dedicated 4-pixel hover zone at the top screen edge automatically exposes the control bar on demand.

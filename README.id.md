@@ -18,6 +18,16 @@ Berbeda dengan dock browser biasa atau aplikasi overlay berbasis Electron yang r
 
 ---
 
+## Preview Antarmuka
+
+| Tampilan Live Stream & Chat | Pengaturan Tampilan & Kustomisasi |
+| :---: | :---: |
+| <img src="preview1.png" width="340" alt="Tampilan Live Stream & Chat" /> | <img src="preview2.png" width="340" alt="Pengaturan Tampilan & Kustomisasi" /> |
+| **Pengaturan Google TTS & Audio Alert** | **Konfigurasi Tombol Pintas (Keybinds)** |
+| <img src="preview3.png" width="340" alt="Pengaturan Google TTS & Audio Alert" /> | <img src="preview4.png" width="340" alt="Konfigurasi Tombol Pintas" /> |
+
+---
+
 ## Fitur Utama
 
 - **Ghost Mode Sejati**: Menghilangkan seluruh bingkai jendela dan title bar, menyisakan deretan bubble chat transparan dan indikator penonton (*viewer count*). Area hover setinggi 4 piksel di tepi atas layar memungkinkan panel kontrol dipanggil kembali secara otomatis saat kursor mendekat.
